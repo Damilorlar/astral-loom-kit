@@ -24,6 +24,13 @@ We welcome contributions to `astral-loom-kit`! Please follow these guidelines to
    npm run build
    ```
 
+4. **Run testnet integration tests (optional):**
+   ```bash
+   RUN_TESTNET_TESTS=true npm run test:testnet
+   ```
+   This runs real end-to-end flows on Stellar Testnet and requires network access.
+   See the test file for details on required setup.
+
 ## Coding Conventions
 
 - **TypeScript:** Write all new code in strict TypeScript (avoid `any`).
